@@ -1,0 +1,10 @@
+{
+  "name": "SLATE",
+  "description": "A modern digital educational platform inspired by South African school slates. Features student, teacher, parent, and admin role dashboards, interactive writable chalk slates, real-time AI study tutor assist, and database schema generators.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
